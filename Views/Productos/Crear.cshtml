@@ -1,0 +1,33 @@
+@model marcas_blancas.Models.Producto
+
+<h2>Registrar Producto</h2>
+
+<form method="post">
+
+    <label>Código</label>
+    <input asp-for="Codigo" />
+    <br />
+
+    <label>Nombre</label>
+    <input asp-for="Nombre" />
+    <br />
+
+    <label>Categoría</label>
+    <input asp-for="Categoria" />
+    <br />
+
+    <label>Tipo Marca</label>
+    <input asp-for="TipoMarca" />
+    <br />
+
+    <label>Precio</label>
+    <input asp-for="Precio" />
+    <br />
+
+    <label>Descripción</label>
+    <input asp-for="Descripcion" />
+    <br />
+
+    <button type="submit">Guardar</button>
+
+</form>
